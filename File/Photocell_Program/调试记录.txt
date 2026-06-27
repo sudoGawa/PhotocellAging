@@ -1,0 +1,1 @@
+pyinstaller --noconsole --onefile --distpath="D:\Photocell\File\Photocell_Program" --add-data "PhotocellAgingTestStudio.ui;." --add-data "Photo.ico;." --icon="Photo.ico" --name "PhotocellAgingTestStudio4.0" "PhotocellAgingTestStudio4.0.py"
